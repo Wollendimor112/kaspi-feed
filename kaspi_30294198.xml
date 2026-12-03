@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-02 17:10" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-03 09:40" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
     <company>30294198</company>
     <merchantid>30294198</merchantid>
     <offers>
@@ -8,9 +8,9 @@
             <brand>dbl</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="61.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="61.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="122.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="122.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">99909</cityprice>
@@ -24,8 +24,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="10.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -40,7 +40,7 @@
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="16.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">126090</cityprice>
@@ -52,9 +52,9 @@
             <brand>bella-krasota</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="12.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">80590</cityprice>
@@ -67,9 +67,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="11.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="11.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="22.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="22.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">76090</cityprice>
@@ -82,8 +82,8 @@
             <brand>ideal-tekhnika</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="45.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="45.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="90.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="90.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -96,8 +96,8 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="4.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -110,14 +110,15 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="3.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="9.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">113090</cityprice>
                 <cityprice cityId="511010000">113090</cityprice>
                 <cityprice cityId="515230100">113090</cityprice>
+                <cityprice cityId="311010000">113090</cityprice>
             </cityprices>
         </offer>
         <offer sku="165523038_199285855">
@@ -125,8 +126,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="24.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="24.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="48.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="48.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -139,8 +140,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="66.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="66.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="132.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="132.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -153,8 +154,8 @@
             <brand>frico-tires</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="20.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="20.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -167,8 +168,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="16.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="16.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -182,8 +183,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="9.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="16.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="16.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -197,8 +198,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="15.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="15.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="30.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="30.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -222,8 +223,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="49.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="49.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="98.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="98.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -237,8 +238,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="106.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="106.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="212.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="212.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -251,8 +252,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="39.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="39.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="78.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="78.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -279,10 +280,11 @@
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">54590</cityprice>
+                <cityprice cityId="311010000">54590</cityprice>
             </cityprices>
         </offer>
         <offer sku="171496938_581763589">
@@ -290,13 +292,14 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="73.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="73.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="146.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="146.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">194990</cityprice>
                 <cityprice cityId="515230100">194990</cityprice>
+                <cityprice cityId="311010000">194990</cityprice>
             </cityprices>
         </offer>
         <offer sku="149703110_387002206">
@@ -304,9 +307,9 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="40.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="40.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="80.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="80.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">99490</cityprice>
@@ -320,8 +323,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -334,8 +337,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="45.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="45.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="90.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="90.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -348,8 +351,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="100.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="100.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="200.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="200.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -362,8 +365,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -376,8 +379,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="23.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="23.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="46.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="46.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -390,14 +393,15 @@
             <brand>bella-krasota</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="26.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="26.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="52.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="52.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">84490</cityprice>
                 <cityprice cityId="511010000">84490</cityprice>
                 <cityprice cityId="515230100">84490</cityprice>
+                <cityprice cityId="311010000">84490</cityprice>
             </cityprices>
         </offer>
         <offer sku="173294621_071950998">
@@ -405,8 +409,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="47.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="47.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="94.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="94.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -420,8 +424,8 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="18.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="18.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="36.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="36.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -434,8 +438,8 @@
             <brand />
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="12.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="54.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="54.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="108.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="108.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -449,8 +453,8 @@
             <brand>premier</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="10.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="20.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="20.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -463,9 +467,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="24.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="24.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="10.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">116390</cityprice>
@@ -479,8 +483,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="7.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="7.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="14.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="14.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -493,9 +497,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="27.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="27.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="54.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="54.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="10.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">103390</cityprice>
@@ -531,9 +535,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">105990</cityprice>
@@ -573,8 +577,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="22.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="104.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="104.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="208.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="208.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -588,9 +592,9 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="18.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="18.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="36.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="36.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">480990</cityprice>
@@ -603,13 +607,14 @@
             <brand>crossleader</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="205.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="205.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="410.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="410.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="24.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">25390</cityprice>
                 <cityprice cityId="515230100">25390</cityprice>
+                <cityprice cityId="311010000">25390</cityprice>
             </cityprices>
         </offer>
         <offer sku="118349813_556844658">
@@ -619,7 +624,7 @@
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="311010000">94890</cityprice>
@@ -630,8 +635,8 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="11.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="11.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="22.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="22.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -645,8 +650,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="38.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="38.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="76.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="76.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -660,8 +665,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="84.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="84.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="168.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="168.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -674,13 +679,14 @@
             <brand>crossleader</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="43.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="43.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="70.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="70.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="24.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">26690</cityprice>
                 <cityprice cityId="515230100">26690</cityprice>
+                <cityprice cityId="311010000">26690</cityprice>
             </cityprices>
         </offer>
         <offer sku="137092070_587155888">
@@ -688,8 +694,8 @@
             <brand>frico-tires</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="298.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="298.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="596.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="596.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -702,9 +708,9 @@
             <brand>dbl</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="22.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="22.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="44.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="44.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">34990</cityprice>
@@ -720,7 +726,7 @@
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">55890</cityprice>
@@ -734,7 +740,7 @@
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="16.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">126090</cityprice>
@@ -746,8 +752,8 @@
             <brand>pozis</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="10.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -760,8 +766,8 @@
             <brand>frico-tires</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="596.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="596.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="1192.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="1192.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -774,8 +780,8 @@
             <brand>premier</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="33.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="33.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="66.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="66.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -788,8 +794,8 @@
             <brand>frico-tires</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="461.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="461.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="922.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="922.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -802,8 +808,8 @@
             <brand>premier</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="15.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="15.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="30.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="30.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -816,12 +822,14 @@
             <brand>diamond</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
-                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="4.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">123490</cityprice>
+                <cityprice cityId="511010000">123490</cityprice>
+                <cityprice cityId="515230100">123490</cityprice>
             </cityprices>
         </offer>
         <offer sku="162936261_609274404">
@@ -831,7 +839,7 @@
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="311010000">119990</cityprice>
@@ -845,8 +853,8 @@
             <brand>frico-tires</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="223.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="223.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="446.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="446.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -873,13 +881,14 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="7.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="7.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="14.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="14.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">253490</cityprice>
                 <cityprice cityId="515230100">253490</cityprice>
+                <cityprice cityId="311010000">253490</cityprice>
             </cityprices>
         </offer>
         <offer sku="148786732_561769969">
@@ -887,9 +896,9 @@
             <brand>cross-leader</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="57.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="57.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="20.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="110.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="110.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="24.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">25390</cityprice>
@@ -902,8 +911,8 @@
             <brand>ideal-tekhnika</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="45.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="45.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="90.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="90.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -929,8 +938,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="19.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="52.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="52.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="104.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="104.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -954,9 +963,9 @@
             <brand>aston</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="27.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="16.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="16.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">5190</cityprice>
@@ -970,8 +979,8 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="16.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="16.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -984,8 +993,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="16.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="16.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="32.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="32.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -998,8 +1007,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="13.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="13.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="26.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="26.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1025,8 +1034,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="34.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="34.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="68.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="68.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1039,8 +1048,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="96.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="96.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="192.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="192.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1053,8 +1062,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="9.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="76.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="76.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="152.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="152.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1068,13 +1077,13 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="511010000">350890</cityprice>
-                <cityprice cityId="515230100">350890</cityprice>
+                <cityprice cityId="511010000">357490</cityprice>
+                <cityprice cityId="515230100">357490</cityprice>
             </cityprices>
         </offer>
         <offer sku="171404580_396385163">
@@ -1082,8 +1091,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="42.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="42.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="84.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="84.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1110,14 +1119,15 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="14.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="14.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="20.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="20.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">136490</cityprice>
                 <cityprice cityId="511010000">136490</cityprice>
                 <cityprice cityId="515230100">136490</cityprice>
+                <cityprice cityId="311010000">136490</cityprice>
             </cityprices>
         </offer>
         <offer sku="133052680_015750655">
@@ -1127,7 +1137,7 @@
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="311010000">77390</cityprice>
@@ -1151,9 +1161,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="14.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="37.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="37.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="74.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="74.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">60490</cityprice>
@@ -1167,9 +1177,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="18.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="18.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="36.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="36.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">70890</cityprice>
@@ -1181,13 +1191,12 @@
             <model>Матрас Diamond PRESTIG, 160x200x22 см</model>
             <brand>diamond</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">75390</cityprice>
                 <cityprice cityId="311010000">75390</cityprice>
             </cityprices>
         </offer>
@@ -1224,12 +1233,14 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="21.0" />
-                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="28.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">58490</cityprice>
+                <cityprice cityId="511010000">58490</cityprice>
+                <cityprice cityId="515230100">58490</cityprice>
                 <cityprice cityId="311010000">58490</cityprice>
             </cityprices>
         </offer>
@@ -1254,7 +1265,7 @@
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="311010000">40990</cityprice>
@@ -1265,9 +1276,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="10.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">57890</cityprice>
@@ -1280,9 +1291,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="22.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="33.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="33.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="66.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="66.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">60490</cityprice>
@@ -1296,9 +1307,9 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="20.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="7.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="7.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="14.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="14.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="9.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">266490</cityprice>
@@ -1325,9 +1336,9 @@
             <brand>ideal-tekhnika</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="8.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">37090</cityprice>
@@ -1340,13 +1351,14 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="5.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="10.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">24090</cityprice>
                 <cityprice cityId="515230100">24090</cityprice>
+                <cityprice cityId="311010000">24090</cityprice>
             </cityprices>
         </offer>
         <offer sku="163412416_381231653">
@@ -1380,8 +1392,8 @@
             <brand>platinum</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="79.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="79.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="158.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="158.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1421,8 +1433,8 @@
             <brand>klass-2</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="18.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="18.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="36.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="36.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1450,8 +1462,8 @@
             <brand>Rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="14.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="16.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="16.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="32.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="32.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1465,8 +1477,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="54.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="54.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="106.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="106.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1479,9 +1491,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="19.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="109.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="109.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="11.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="218.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="218.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="24.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">33190</cityprice>
@@ -1495,14 +1507,15 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="3.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="9.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">113090</cityprice>
                 <cityprice cityId="511010000">113090</cityprice>
                 <cityprice cityId="515230100">113090</cityprice>
+                <cityprice cityId="311010000">113090</cityprice>
             </cityprices>
         </offer>
         <offer sku="303011182">
@@ -1524,9 +1537,9 @@
             <brand>dbl</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="11.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="11.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="22.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="22.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="7.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">82490</cityprice>
@@ -1540,8 +1553,8 @@
             <brand>KLASS</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="90.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="90.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="180.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="180.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1554,13 +1567,16 @@
             <model>Матрас Diamond Diamond, 160x200x18 см</model>
             <brand>diamond</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">54590</cityprice>
+                <cityprice cityId="511010000">54910</cityprice>
+                <cityprice cityId="515230100">54910</cityprice>
+                <cityprice cityId="311010000">54910</cityprice>
+                <cityprice cityId="750000000">54910</cityprice>
             </cityprices>
         </offer>
         <offer sku="167109327_946657823">
@@ -1568,8 +1584,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="26.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="26.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="52.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="52.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1612,10 +1628,11 @@
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="50.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">57890</cityprice>
+                <cityprice cityId="311010000">57890</cityprice>
             </cityprices>
         </offer>
         <offer sku="163412418_907992653">
@@ -1636,9 +1653,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="13.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="16.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="16.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">70890</cityprice>
@@ -1667,7 +1684,7 @@
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="311010000">37090</cityprice>
@@ -1678,9 +1695,9 @@
             <brand>diamond</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="28.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="28.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="56.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="56.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">63690</cityprice>
@@ -1694,9 +1711,9 @@
             <brand>ideal-tekhnika</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="41.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="41.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="82.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="82.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="12.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">37090</cityprice>
@@ -1710,9 +1727,9 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="10.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">68290</cityprice>
@@ -1725,8 +1742,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="9.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="9.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="18.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="18.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1740,8 +1757,8 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="10.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1755,13 +1772,11 @@
             <brand>diamond</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="15.0" />
+                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
+                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="38.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="511010000">33790</cityprice>
-                <cityprice cityId="515230100">33790</cityprice>
                 <cityprice cityId="311010000">33790</cityprice>
             </cityprices>
         </offer>
@@ -1770,8 +1785,8 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="10.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1784,13 +1799,14 @@
             <brand>crossleader</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="140.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="140.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="280.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="280.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="24.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">42290</cityprice>
                 <cityprice cityId="515230100">42290</cityprice>
+                <cityprice cityId="311010000">42290</cityprice>
             </cityprices>
         </offer>
         <offer sku="148646136_613512931">
@@ -1798,13 +1814,14 @@
             <brand>crossleader</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="156.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="156.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="288.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="288.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="24.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">22790</cityprice>
                 <cityprice cityId="515230100">22790</cityprice>
+                <cityprice cityId="311010000">22790</cityprice>
             </cityprices>
         </offer>
         <offer sku="132567673_140076220">
@@ -1812,8 +1829,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1826,8 +1843,8 @@
             <brand>ideal-tekhnika</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="25.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="25.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="50.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="50.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1840,13 +1857,13 @@
             <brand>crossleader</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="20.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="20.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="511010000">22909</cityprice>
-                <cityprice cityId="515230100">22909</cityprice>
+                <cityprice cityId="511010000">18890</cityprice>
+                <cityprice cityId="515230100">18890</cityprice>
             </cityprices>
         </offer>
         <offer sku="150633856_603871903">
@@ -1882,14 +1899,15 @@
             <brand>diamond</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="15.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="15.0" />
-                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="30.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="30.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">266490</cityprice>
                 <cityprice cityId="511010000">266490</cityprice>
                 <cityprice cityId="515230100">266490</cityprice>
+                <cityprice cityId="311010000">266490</cityprice>
             </cityprices>
         </offer>
         <offer sku="114957004_562877776">
@@ -1899,7 +1917,7 @@
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="10.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="311010000">71490</cityprice>
@@ -1982,13 +2000,81 @@
             <brand>diamond</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="14.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="14.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="28.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="28.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="511010000">31190</cityprice>
                 <cityprice cityId="515230100">31190</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="853086271">
+            <model>Кровать Bella Mebel ALBERTO односпальная, 90x200 см (без матраса, без подъёмного механизма) серый</model>
+            <brand>bella-mebel</brand>
+            <availabilities>
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
+                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
+                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="311010000">58490</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="110917733_209882397">
+            <model>Rebus RFS-24 HRND белый + монтажный комплект</model>
+            <brand>rebus</brand>
+            <availabilities>
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="4.0" />
+                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="511010000">422490</cityprice>
+                <cityprice cityId="515230100">422490</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="101656748_376461078">
+            <model>Rebus RS-09 HRND белый + монтажный комплект</model>
+            <brand>rebus</brand>
+            <availabilities>
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="4.0" />
+                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="511010000">116990</cityprice>
+                <cityprice cityId="515230100">116990</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="150015596_020203953">
+            <model>Духовой шкаф Platinium PLM-EM4002BL черный</model>
+            <brand>platinium</brand>
+            <availabilities>
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
+                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
+                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="311010000">96890</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="101656744_191678059">
+            <model>Rebus RS-18 HRND белый + монтажный комплект</model>
+            <brand>Rebus</brand>
+            <availabilities>
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="4.0" />
+                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="511010000">201490</cityprice>
+                <cityprice cityId="515230100">201490</cityprice>
             </cityprices>
         </offer>
     </offers>
