@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-03 17:10" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-04 17:10" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
     <company>30294198</company>
     <merchantid>30294198</merchantid>
     <offers>
@@ -348,8 +348,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="100.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="100.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="99.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="99.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -405,8 +405,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="47.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="47.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="46.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="46.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -587,12 +587,13 @@
             <model>Bella Mebel AMALFI 6D, предметов в наборе 5 шт однотонный</model>
             <brand>bella-mebel</brand>
             <availabilities>
-                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="18.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="18.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="13.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="13.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
             </availabilities>
             <cityprices>
+                <cityprice cityId="750000000">480990</cityprice>
                 <cityprice cityId="511010000">480990</cityprice>
                 <cityprice cityId="515230100">480990</cityprice>
                 <cityprice cityId="311010000">480990</cityprice>
@@ -1222,9 +1223,9 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="20.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="4.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">58490</cityprice>
@@ -1452,7 +1453,7 @@
             <model>Газовая варочная поверхность Rebus RBG5804 серебристый</model>
             <brand>Rebus</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="14.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="12.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="16.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="16.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1481,7 +1482,7 @@
             <model>Пылесос Rebus RV-9555 красный</model>
             <brand>rebus</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="19.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="15.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="109.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="109.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="11.0" />
@@ -1642,8 +1643,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="13.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="7.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="7.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
             </availabilities>
             <cityprices>
@@ -1698,7 +1699,7 @@
             <model>Пылесос IDEAL VC-2000 темно‑серый</model>
             <brand>ideal-tekhnika</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="41.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="41.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
@@ -1762,10 +1763,13 @@
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="14.0" />
+                <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="311010000">33790</cityprice>
+                <cityprice cityId="511010000">34910</cityprice>
+                <cityprice cityId="515230100">34910</cityprice>
+                <cityprice cityId="750000000">34910</cityprice>
+                <cityprice cityId="311010000">34910</cityprice>
             </cityprices>
         </offer>
         <offer sku="117056938">
@@ -1829,8 +1833,8 @@
             <brand>ideal-tekhnika</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="25.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="25.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="22.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="22.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
