@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-11 11:13" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-11 14:10" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
     <company>30294198</company>
     <merchantid>30294198</merchantid>
     <offers>
@@ -37,13 +37,12 @@
             <model>Bella Mebel LILIANA 180х200</model>
             <brand>bella-mebel</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="15.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="15.0" />
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="10.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">126090</cityprice>
                 <cityprice cityId="511010000">126090</cityprice>
                 <cityprice cityId="515230100">126090</cityprice>
                 <cityprice cityId="311010000">126090</cityprice>
@@ -53,12 +52,13 @@
             <model>Матрас Bella Siesta , 160x200x14 см</model>
             <brand>bella-krasota</brand>
             <availabilities>
-                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="6.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="6.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
             </availabilities>
             <cityprices>
+                <cityprice cityId="750000000">80590</cityprice>
                 <cityprice cityId="511010000">80590</cityprice>
                 <cityprice cityId="515230100">80590</cityprice>
                 <cityprice cityId="311010000">80590</cityprice>
@@ -112,8 +112,8 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="3.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -292,8 +292,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="73.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="73.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="71.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="71.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -364,13 +364,13 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="5.0" />
+                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
+                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="511010000">454990</cityprice>
-                <cityprice cityId="515230100">454990</cityprice>
+                <cityprice cityId="515230100">426990</cityprice>
+                <cityprice cityId="511010000">426990</cityprice>
             </cityprices>
         </offer>
         <offer sku="132844831_006710049">
@@ -561,7 +561,7 @@
             <model>Морозильник Platinium PLM-1100S 1100 л серый</model>
             <brand>platinium</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="11.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -590,8 +590,8 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="13.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="13.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="38.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="38.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -731,13 +731,12 @@
             <model>Матрас Bella Mebel LILIANA, 180x200x25 см</model>
             <brand>bella-mebel</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="15.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="15.0" />
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="10.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">126090</cityprice>
                 <cityprice cityId="511010000">126090</cityprice>
                 <cityprice cityId="515230100">126090</cityprice>
                 <cityprice cityId="311010000">126090</cityprice>
@@ -987,13 +986,13 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="5.0" />
+                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
+                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="511010000">318490</cityprice>
-                <cityprice cityId="515230100">318490</cityprice>
+                <cityprice cityId="511010000">299990</cityprice>
+                <cityprice cityId="515230100">299990</cityprice>
             </cityprices>
         </offer>
         <offer sku="166707826_163769457">
@@ -1014,7 +1013,7 @@
             <model>Холодильная витрина Rebus RS-620 черный</model>
             <brand>rebus</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1085,8 +1084,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="42.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="42.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="40.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="40.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1302,8 +1301,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="19.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="7.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="7.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="5.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
             </availabilities>
             <cityprices>
@@ -1317,7 +1316,7 @@
             <model>Vesta V9C2000 красный</model>
             <brand>vesta</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1398,13 +1397,15 @@
             <model>Кухонная плита Platinium PLMHB-9003 черный</model>
             <brand>platinium</brand>
             <availabilities>
-                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="113.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="113.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">183824</cityprice>
+                <cityprice cityId="750000000">214490</cityprice>
+                <cityprice cityId="511010000">214490</cityprice>
+                <cityprice cityId="515230100">214490</cityprice>
             </cityprices>
         </offer>
         <offer sku="133431957_378462970">
@@ -1439,14 +1440,15 @@
             <model>Кухонная плита Platinium PLMHB-9003 серый</model>
             <brand>platinium</brand>
             <availabilities>
-                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
-                <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="24.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="24.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="511010000">187413</cityprice>
-                <cityprice cityId="515230100">187413</cityprice>
+                <cityprice cityId="750000000">214490</cityprice>
+                <cityprice cityId="511010000">214490</cityprice>
+                <cityprice cityId="515230100">214490</cityprice>
             </cityprices>
         </offer>
         <offer sku="132425045_216088855">
@@ -1482,7 +1484,7 @@
             <model>Пылесос Rebus RV-9555 красный</model>
             <brand>rebus</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="15.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="13.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="99.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="99.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="11.0" />
@@ -1499,8 +1501,8 @@
             <brand>bella-mebel</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="3.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1574,7 +1576,7 @@
             <model>Холодильник Platinium PLNF-750H черный</model>
             <brand>platinium</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="26.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="26.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1629,7 +1631,7 @@
             <model>Настольная электропечь IDEAL LUX 4510 красный</model>
             <brand>ideal-tekhnika</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="13.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="11.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1684,7 +1686,7 @@
             <model>Матрас Diamond LOTUS, 160x200x22 см</model>
             <brand>diamond</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="17.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="17.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1699,7 +1701,7 @@
             <model>Пылесос IDEAL VC-2000 темно‑серый</model>
             <brand>ideal-tekhnika</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="31.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="31.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
@@ -1803,8 +1805,8 @@
             <brand>crossleader</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="136.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="136.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="132.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="132.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1831,13 +1833,16 @@
             <model>IDEAL ID-75 синий</model>
             <brand>ideal-tekhnika</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">64390</cityprice>
+                <cityprice cityId="750000000">74090</cityprice>
+                <cityprice cityId="511010000">74090</cityprice>
+                <cityprice cityId="515230100">74090</cityprice>
+                <cityprice cityId="311010000">74090</cityprice>
             </cityprices>
         </offer>
         <offer sku="148645728_884696174">
@@ -1986,12 +1991,13 @@
             <model>Матрас Diamond DIAMOND, 80x200x18 см</model>
             <brand>diamond</brand>
             <availabilities>
-                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
+                <cityprice cityId="750000000">31190</cityprice>
                 <cityprice cityId="511010000">31190</cityprice>
                 <cityprice cityId="515230100">31190</cityprice>
             </cityprices>
