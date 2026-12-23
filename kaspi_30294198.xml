@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-22 14:10" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-23 14:10" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
     <company>30294198</company>
     <merchantid>30294198</merchantid>
     <offers>
@@ -355,7 +355,7 @@
         <offer sku="163412418_907992653">
             <model>IDEAL LUX 4510 красный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="11.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -367,7 +367,7 @@
         <offer sku="173294621_071950998">
             <model>Холодильная витрина Rebus RS 1220 черный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="46.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="46.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -381,13 +381,13 @@
         <offer sku="163412416_381231653">
             <model>IDEAL LUX 4510 черный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">35790</cityprice>
+                <cityprice cityId="750000000">46390</cityprice>
             </cityprices>
         </offer>
         <offer sku="140493883_270477670">
@@ -470,7 +470,7 @@
         <offer sku="140563974_682621200">
             <model>Холодильная витрина PLATINIUM PLSC-660S черный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="11.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="54.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="54.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -525,8 +525,8 @@
             <model>Портативная колонка DBL DJ-3122 черный</model>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="46.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="46.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="44.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="44.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
             </availabilities>
             <cityprices>
@@ -551,13 +551,12 @@
         <offer sku="152186875_208235973">
             <model>Кухонная плита KLASS T9512B6-0003 белый</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="17.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="17.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">266490</cityprice>
                 <cityprice cityId="511010000">266490</cityprice>
                 <cityprice cityId="515230100">266490</cityprice>
             </cityprices>
@@ -592,7 +591,7 @@
         <offer sku="132150814_393164330">
             <model>Холодильник Rebus RFAU-600DGNFO серый</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="7.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="7.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -632,9 +631,9 @@
         <offer sku="173965463_307374032">
             <model>Кухонная плита Platinium PLMHB-9003 черный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="11.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="74.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="74.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="14.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="69.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="69.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -658,7 +657,7 @@
         <offer sku="134589745_841044035">
             <model>Холодильник Rebus RfAU-600BLNFO черный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="15.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="15.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -821,7 +820,7 @@
         <offer sku="138727712_174746602">
             <model>Холодильная витрина Platinum PLSC-550S черный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="9.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="78.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="78.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -862,7 +861,7 @@
         <offer sku="140081934_270290263">
             <model>Холодильник Platinium PLSD-570 445 л белый</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="19.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="18.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1072,7 +1071,7 @@
         <offer sku="133431963_307516960">
             <model>Rebus R23IND950S серебристый</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1108,13 +1107,12 @@
         <offer sku="132145824_644674366">
             <model>Холодильник Rebus RFAU-550DGNFO серый</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
+                <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="9.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="9.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">266490</cityprice>
                 <cityprice cityId="511010000">266490</cityprice>
                 <cityprice cityId="515230100">266490</cityprice>
             </cityprices>
@@ -1134,7 +1132,7 @@
         <offer sku="156863482_785619312">
             <model>Морозильник Platinium PLM-1100S 1100 л серый</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="9.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1185,7 +1183,7 @@
         <offer sku="133431957_378462970">
             <model>Rebus R23IND950BL черный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="20.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="16.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1197,7 +1195,7 @@
         <offer sku="167273196_774718352">
             <model>Холодильная витрина Platinium LX-850 голубой</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="33.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="33.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1211,7 +1209,7 @@
         <offer sku="149703110_387002206">
             <model>Духовой шкаф Platinium PLM-EM4002S серый</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="38.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="38.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
@@ -1500,7 +1498,7 @@
             <model>Diamond VIOLA 6D, предметов в наборе 5 шт</model>
             <brand>diamond</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1573,8 +1571,8 @@
             <brand>crossleader</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="130.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="130.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="126.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="126.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1628,7 +1626,7 @@
             <model>Морозильник Platinium PLM-820S 820 л серый</model>
             <brand>platinium</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="8.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="8.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1672,8 +1670,8 @@
             <brand>platinium</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="38.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="38.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="35.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="35.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1685,9 +1683,9 @@
             <model>Холодильник Platinium PLNF-750H черный</model>
             <brand>platinium</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="26.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="26.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="21.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="21.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1714,7 +1712,7 @@
             <model>Холодильник Platinium PLNF675AC черный</model>
             <brand>platinium</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="18.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="17.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="104.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="104.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1800,8 +1798,8 @@
             <brand>rebus</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="64.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="64.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="62.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="62.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1913,7 +1911,7 @@
             <model>Холодильник Platinium DR-390 белый</model>
             <brand>platinium</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="75.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="75.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1943,8 +1941,8 @@
             <brand>diamond</brand>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="108.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="108.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="3.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1986,7 +1984,7 @@
             <model>Кухонная плита KLASS T6402B6-0001 белый</model>
             <brand>KLASS</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="90.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="90.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -2014,7 +2012,7 @@
             <model>Электрическая варочная поверхность Rebus RBE-TIC301 черный</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="22.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="17.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="33.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="33.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
@@ -2044,7 +2042,7 @@
             <model>Электрическая варочная поверхность Rebus Rebus RBE-TIC401 elektr черный</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="37.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="37.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
@@ -2174,9 +2172,9 @@
             <model>Кухонная плита Platinium PLMHB-9003 серый</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="9.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="75.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="75.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="12.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="65.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="65.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -2247,8 +2245,8 @@
             <brand />
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="121.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="121.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="101.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="101.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
