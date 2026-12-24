@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-24 12:40" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-24 17:10" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd">
     <company>30294198</company>
     <merchantid>30294198</merchantid>
     <offers>
@@ -393,7 +393,7 @@
         <offer sku="140493883_270477670">
             <model>Матрас Diamond DIAMOND, 160x200x18 см</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="11.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -525,8 +525,8 @@
             <model>Портативная колонка DBL DJ-3122 черный</model>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="44.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="44.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="45.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="45.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
             </availabilities>
             <cityprices>
@@ -783,7 +783,7 @@
         <offer sku="324611078">
             <model>Матрас Bella Mebel LILIANA, 180x200x25 см</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
@@ -873,7 +873,7 @@
         <offer sku="100731590_701066529">
             <model>Матрас Bella Mebel Liliana 180</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="4.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="4.0" />
@@ -910,7 +910,7 @@
         <offer sku="140494896_741999988">
             <model>Матрас Diamond LOTUS, 180x200x22 см</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="8.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="9.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="26.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="26.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="10.0" />
@@ -925,7 +925,7 @@
         <offer sku="144668464_405890339">
             <model>Матрас Diamond Diamond, 90x200x18 см</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -964,7 +964,7 @@
         <offer sku="150015559_629889227">
             <model>Духовой шкаф Rebus CV7007BL черный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
@@ -1046,8 +1046,8 @@
             <model>Пылесос Rebus RV-9555 красный</model>
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="13.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="94.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="94.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="84.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="84.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="11.0" />
             </availabilities>
             <cityprices>
@@ -1169,7 +1169,7 @@
         <offer sku="150060707_542845037">
             <model>Духовой шкаф Rebus CV4005BL черный</model>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="7.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="27.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="27.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
@@ -1499,7 +1499,7 @@
             <model>Diamond VIOLA 6D, предметов в наборе 5 шт</model>
             <brand>diamond</brand>
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="6.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="12.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="12.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -1586,8 +1586,8 @@
             <brand>crossleader</brand>
             <availabilities>
                 <availability available="no" storeId="30294198_PP1" preOrder="0" stockCount="0.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="191.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="191.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="189.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="189.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
             </availabilities>
             <cityprices>
@@ -1886,7 +1886,7 @@
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="10.0" />
                 <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="5.0" />
                 <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="6.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">38390</cityprice>
@@ -2001,7 +2001,7 @@
             <model>Вентилятор Rebus MFS-18-3 серебристый</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="30.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="29.0" />
                 <availability available="no" storeId="30294198_003" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0005" preOrder="0" stockCount="0.0" />
                 <availability available="no" storeId="30294198_0006" preOrder="0" stockCount="0.0" />
@@ -2044,9 +2044,9 @@
             <model>Электрическая варочная поверхность Rebus Rebus RBE-TIC401 elektr черный</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="3.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="37.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="37.0" />
+                <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="13.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="27.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="27.0" />
                 <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="3.0" />
             </availabilities>
             <cityprices>
@@ -2074,9 +2074,9 @@
             <brand />
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="32.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="18.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="18.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="10.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="15.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="15.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="9.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">58490</cityprice>
@@ -2218,9 +2218,9 @@
             <brand />
             <availabilities>
                 <availability available="yes" storeId="30294198_PP1" preOrder="0" stockCount="5.0" />
-                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="23.0" />
-                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="23.0" />
-                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="5.0" />
+                <availability available="yes" storeId="30294198_003" preOrder="0" stockCount="17.0" />
+                <availability available="yes" storeId="30294198_0005" preOrder="0" stockCount="17.0" />
+                <availability available="yes" storeId="30294198_0006" preOrder="0" stockCount="7.0" />
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">50090</cityprice>
